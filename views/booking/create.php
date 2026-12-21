@@ -34,6 +34,6 @@ $this->title='Создание заявки';
     <?php ActiveForm::end(); ?>
 
     <p class="mt-3">
-        <?= Html::a('Создали заявку? Ваши заявки', ['/site/login']) ?>
+        <?= Html::a('Создали заявку? Ваши заявки', ['/booking/index']) ?>
     </p>
 </div>

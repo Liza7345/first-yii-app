@@ -39,5 +39,25 @@ class Booking extends ActiveRecord {
             self::PAYMENT_SBP => 'СБП'
         ];
     }
+
+    public function getRoom()
+    {
+        return $this->hasOne(Room::class, ['id' => 'room_id']);
+    }
+
+    public function getUser()
+    {
+        return $this->hasOne(User::class, ['id' => 'user_id']);
+    }
+
+    public function getPaymentMethodLabel()
+    {
+        return self::paymentMethodLabels()[$this->payment_method] ?? $this->payment_method;
+    }
+
+    public function getStatusLabel()
+    {
+        return self::statusLabels()[$this->status] ?? $this->status;
+    }
 }
 ?>
