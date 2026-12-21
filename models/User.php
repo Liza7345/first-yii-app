@@ -12,16 +12,6 @@ class User extends ActiveRecord implements IdentityInterface
     public const ROLE_USER = 'user';
 
     public const ROLE_ADMIN = 'admin';
-
-    // public int|string $id = '';
-    // public string $username = '';
-    // public string $full_name = '';
-    // public string $phone = '';
-    // public string $email = '';
-    // public string $role = '';
-    // public string $passwordHash = '';
-    // public string $authKey = '';
-    // public string $accessToken = '';
     
     public static function findIdentity($id)
     {
